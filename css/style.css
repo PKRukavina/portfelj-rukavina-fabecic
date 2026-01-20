@@ -1,0 +1,138 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    color: #1B3C53;
+    background-color: #D2C1B6;
+    font-family: "Poppins", sans-serif;
+}
+
+header{
+    width: 100%;
+    margin: 0 auto;
+    border: none;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    color: #D2C1B6;
+    background-color: #456882;
+}
+
+li a {
+    text-decoration: none;
+    color: aliceblue;
+    text-transform: uppercase;
+    display: block;
+}
+
+li a:hover {
+    color: #D2C1B6;
+    transform: scale(1.02);
+}
+
+.navigation {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+img{
+    width: 100%;
+    max-width: 100%;
+}
+
+.logo{
+    width: 200px;
+}
+.nav-links{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: none;
+}
+
+h1{
+    text-align: center;
+    text-transform: uppercase;
+}
+
+section {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+.portrait{
+    border-radius: 15px;
+}
+
+article p{
+    margin: 10px;
+    text-align: justify;
+}
+
+button {
+    padding: 15px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    background-color: #456882;
+    border: none;
+    animation: changeColor 2s infinite alternate;
+}
+
+button a {
+    text-decoration: none;
+    color: white;
+    display: block;
+}
+
+button a:hover {
+    color: #D2C1B6;
+    transform: scale(1.02);
+}
+
+footer{
+    text-align: center;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    border-top: 3px solid #456882;
+    color: #456882;
+}
+
+.sitemap{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sitemap a{
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+@media screen and (min-width: 768px){
+    article{
+        width: 45%;
+    }
+    .mobile-navigation{
+        display: none;
+    }
+    .nav-links{
+        display: flex;
+    }
+    .nav-links li{
+        margin: 0 15px;
+    }
+    .nav-links a{
+        text-decoration: none;
+    }
+}
+
+@keyframes changeColor {
+    from { background-color: #456882; }
+    to { background-color: #1B3C53; }
+}
